@@ -1,6 +1,11 @@
 [
   {
     "source": "MLB.com",
+    "title": "Skubal: 'I plan on retiring a New York Met'",
+    "url": "https://www.mlb.com/mets/news/tarik-skubal-introduced-by-mets"
+  },
+  {
+    "source": "MLB.com",
     "title": "Newly extended Ewing has 'fallen in love with being a Met'",
     "url": "https://www.mlb.com/mets/news/a-j-ewing-talks-contract-extension-with-mets"
   },
@@ -11,17 +16,12 @@
   },
   {
     "source": "MLB.com",
-    "title": "Mets finalize 3-year deal with lefty reliever Vesia",
-    "url": "https://www.mlb.com/mets/news/alex-vesia-mets-contract"
-  },
-  {
-    "source": "MLB.com",
-    "title": "Mets secure Benge with 8-year, $130M extension (source)",
+    "title": "Mets finalize Benge's 8-year extension through 2034",
     "url": "https://www.mlb.com/mets/news/carson-benge-mets-extension"
   },
   {
     "source": "MLB.com",
-    "title": "Mets add veteran righty Payamps on Minor League deal (report)",
-    "url": "https://www.mlb.com/mets/news/joel-payamps-mets-minor-league-contract"
+    "title": "Mets finalize 3-year deal with lefty reliever Vesia",
+    "url": "https://www.mlb.com/mets/news/alex-vesia-mets-contract"
   }
 ]
